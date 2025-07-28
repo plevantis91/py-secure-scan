@@ -1,0 +1,8 @@
+# PySecureScan Dependencies
+# This scanner uses only Python standard library modules
+# No external dependencies required for basic functionality
+
+# Optional dependencies for enhanced functionality:
+# psutil>=5.8.0          # For advanced system monitoring
+# requests>=2.25.0        # For web-based security checks
+# cryptography>=3.4.0     # For advanced cryptographic checks

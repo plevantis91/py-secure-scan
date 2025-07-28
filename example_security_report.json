@@ -1,0 +1,314 @@
+{
+  "timestamp": "2025-10-20T00:04:22.290582",
+  "system_info": {
+    "platform": "macOS-26.0.1-arm64-arm-64bit",
+    "python_version": "3.12.0",
+    "hostname": "Peters-MacBook-Pro.local",
+    "architecture": "64bit"
+  },
+  "security_issues": [
+    {
+      "type": "outdated_software",
+      "severity": "medium",
+      "description": "Found 48 outdated packages",
+      "details": [
+        {
+          "package": "anyio",
+          "current_version": "4.9.0",
+          "latest_version": "4.11.0",
+          "type": "python"
+        },
+        {
+          "package": "asttokens",
+          "current_version": "2.4.1",
+          "latest_version": "3.0.0",
+          "type": "python"
+        },
+        {
+          "package": "certifi",
+          "current_version": "2025.7.14",
+          "latest_version": "2025.10.5",
+          "type": "python"
+        },
+        {
+          "package": "charset-normalizer",
+          "current_version": "3.4.2",
+          "latest_version": "3.4.4",
+          "type": "python"
+        },
+        {
+          "package": "click",
+          "current_version": "8.2.1",
+          "latest_version": "8.3.0",
+          "type": "python"
+        },
+        {
+          "package": "decorator",
+          "current_version": "5.1.1",
+          "latest_version": "5.2.1",
+          "type": "python"
+        },
+        {
+          "package": "executing",
+          "current_version": "2.0.1",
+          "latest_version": "2.2.1",
+          "type": "python"
+        },
+        {
+          "package": "Faker",
+          "current_version": "20.1.0",
+          "latest_version": "37.11.0",
+          "type": "python"
+        },
+        {
+          "package": "fastapi",
+          "current_version": "0.116.1",
+          "latest_version": "0.119.0",
+          "type": "python"
+        },
+        {
+          "package": "filelock",
+          "current_version": "3.18.0",
+          "latest_version": "3.20.0",
+          "type": "python"
+        },
+        {
+          "package": "fsspec",
+          "current_version": "2025.7.0",
+          "latest_version": "2025.9.0",
+          "type": "python"
+        },
+        {
+          "package": "gunicorn",
+          "current_version": "19.6.0",
+          "latest_version": "23.0.0",
+          "type": "python"
+        },
+        {
+          "package": "idna",
+          "current_version": "3.10",
+          "latest_version": "3.11",
+          "type": "python"
+        },
+        {
+          "package": "ipython",
+          "current_version": "8.18.1",
+          "latest_version": "9.6.0",
+          "type": "python"
+        },
+        {
+          "package": "itsdangerous",
+          "current_version": "0.24",
+          "latest_version": "2.2.0",
+          "type": "python"
+        },
+        {
+          "package": "jedi",
+          "current_version": "0.19.1",
+          "latest_version": "0.19.2",
+          "type": "python"
+        },
+        {
+          "package": "Jinja2",
+          "current_version": "2.8",
+          "latest_version": "3.1.6",
+          "type": "python"
+        },
+        {
+          "package": "jiter",
+          "current_version": "0.10.0",
+          "latest_version": "0.11.1",
+          "type": "python"
+        },
+        {
+          "package": "llvmlite",
+          "current_version": "0.44.0",
+          "latest_version": "0.45.1",
+          "type": "python"
+        },
+        {
+          "package": "MarkupSafe",
+          "current_version": "0.23",
+          "latest_version": "3.0.3",
+          "type": "python"
+        },
+        {
+          "package": "matplotlib-inline",
+          "current_version": "0.1.6",
+          "latest_version": "0.1.7",
+          "type": "python"
+        },
+        {
+          "package": "more-itertools",
+          "current_version": "10.7.0",
+          "latest_version": "10.8.0",
+          "type": "python"
+        },
+        {
+          "package": "numba",
+          "current_version": "0.61.2",
+          "latest_version": "0.62.1",
+          "type": "python"
+        },
+        {
+          "package": "numpy",
+          "current_version": "1.26.2",
+          "latest_version": "2.3.4",
+          "type": "python"
+        },
+        {
+          "package": "openai",
+          "current_version": "1.97.0",
+          "latest_version": "2.5.0",
+          "type": "python"
+        },
+        {
+          "package": "parso",
+          "current_version": "0.8.3",
+          "latest_version": "0.8.5",
+          "type": "python"
+        },
+        {
+          "package": "Pillow",
+          "current_version": "10.1.0",
+          "latest_version": "12.0.0",
+          "type": "python"
+        },
+        {
+          "package": "pip",
+          "current_version": "25.1.1",
+          "latest_version": "25.2",
+          "type": "python"
+        },
+        {
+          "package": "prompt-toolkit",
+          "current_version": "3.0.41",
+          "latest_version": "3.0.52",
+          "type": "python"
+        },
+        {
+          "package": "pure-eval",
+          "current_version": "0.2.2",
+          "latest_version": "0.2.3",
+          "type": "python"
+        },
+        {
+          "package": "pydantic",
+          "current_version": "2.11.7",
+          "latest_version": "2.12.3",
+          "type": "python"
+        },
+        {
+          "package": "pydantic_core",
+          "current_version": "2.33.2",
+          "latest_version": "2.41.4",
+          "type": "python"
+        },
+        {
+          "package": "pygame",
+          "current_version": "2.6.0",
+          "latest_version": "2.6.1",
+          "type": "python"
+        },
+        {
+          "package": "Pygments",
+          "current_version": "2.17.2",
+          "latest_version": "2.19.2",
+          "type": "python"
+        },
+        {
+          "package": "python-dateutil",
+          "current_version": "2.8.2",
+          "latest_version": "2.9.0.post0",
+          "type": "python"
+        },
+        {
+          "package": "regex",
+          "current_version": "2024.11.6",
+          "latest_version": "2025.9.18",
+          "type": "python"
+        },
+        {
+          "package": "requests",
+          "current_version": "2.32.4",
+          "latest_version": "2.32.5",
+          "type": "python"
+        },
+        {
+          "package": "scipy",
+          "current_version": "1.11.4",
+          "latest_version": "1.16.2",
+          "type": "python"
+        },
+        {
+          "package": "six",
+          "current_version": "1.16.0",
+          "latest_version": "1.17.0",
+          "type": "python"
+        },
+        {
+          "package": "starlette",
+          "current_version": "0.47.2",
+          "latest_version": "0.48.0",
+          "type": "python"
+        },
+        {
+          "package": "tiktoken",
+          "current_version": "0.9.0",
+          "latest_version": "0.12.0",
+          "type": "python"
+        },
+        {
+          "package": "torch",
+          "current_version": "2.7.1",
+          "latest_version": "2.9.0",
+          "type": "python"
+        },
+        {
+          "package": "traitlets",
+          "current_version": "5.14.0",
+          "latest_version": "5.14.3",
+          "type": "python"
+        },
+        {
+          "package": "typing_extensions",
+          "current_version": "4.14.1",
+          "latest_version": "4.15.0",
+          "type": "python"
+        },
+        {
+          "package": "typing-inspection",
+          "current_version": "0.4.1",
+          "latest_version": "0.4.2",
+          "type": "python"
+        },
+        {
+          "package": "uvicorn",
+          "current_version": "0.35.0",
+          "latest_version": "0.38.0",
+          "type": "python"
+        },
+        {
+          "package": "wcwidth",
+          "current_version": "0.2.12",
+          "latest_version": "0.2.14",
+          "type": "python"
+        },
+        {
+          "package": "Werkzeug",
+          "current_version": "0.11.11",
+          "latest_version": "3.1.3",
+          "type": "python"
+        }
+      ]
+    }
+  ],
+  "recommendations": [
+    {
+      "priority": "medium",
+      "category": "Software Updates",
+      "recommendation": "Update all outdated software packages",
+      "action": "Run system updates and keep software current"
+    }
+  ]
+}
